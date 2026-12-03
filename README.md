@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Cookie-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Cookie-Day
 
+![Demo GIF of Happy-Cookie-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Cookie-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Cookie-Day` is a HTML/CSS project.
